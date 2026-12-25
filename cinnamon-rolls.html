@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Cinnamon Rolls</title>
+<meta name="apple-mobile-web-app-title" content="Cinnamon Rolls">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="cinnamon-rolls.png">
+<meta name="claude:search" content="A phone-friendly Cinnabon-style cinnamon roll recipe. Tap to check off shopping items and cooking steps; the page remembers your place.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{--bg:#fdf8f1;--card:#fff;--ink:#2d211a;--mute:#7d6b5e;--acc:#a4521f;--line:#eadfd2}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1511;--card:#2a201a;--ink:#f6ede4;--mute:#b9a697;--acc:#f0a35e;--line:#43342a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:16px}h1{margin:8px 0 2px;font-size:28px}h2{color:var(--acc);font-size:20px;margin:26px 0 8px}
+p{margin:4px 0}.m{color:var(--mute);font-size:15px}
+nav{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;padding:10px 0;z-index:1}
+button{font:inherit;font-weight:600;flex:1;padding:11px 6px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+label{display:flex;gap:14px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px;margin:8px 0}
+input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--acc)}
+label:has(:checked){opacity:.45}label.next{border-color:var(--acc)}
+ul{margin:6px 0;padding-left:18px;font-weight:600}[hidden]{display:none}
+a{color:var(--acc)}</style></head><body><main>
+<h1>Cinnamon Rolls</h1><p class="m">Cinnabon copycat · 350°F · about 4 hours, mostly rising</p>
+<nav><button id="ts" aria-pressed="false">Shop</button><button id="tc" aria-pressed="true">Cook</button><button id="go">My spot ↓</button></nav>
+<section id="shop" hidden>
+<h2>Dough</h2>
+<label><input type="checkbox" id="s0-0"><span>½ cup warm water (95–115°F)</span></label>
+<label><input type="checkbox" id="s0-1"><span>2 packets dry yeast</span></label>
+<label><input type="checkbox" id="s0-2"><span>2 Tbsp sugar</span></label>
+<label><input type="checkbox" id="s0-3"><span>1 box (3.5 oz) instant vanilla pudding</span></label>
+<label><input type="checkbox" id="s0-4"><span>Milk for the pudding (check box, usually 2 cups)</span></label>
+<label><input type="checkbox" id="s0-5"><span>½ cup butter, to melt</span></label>
+<label><input type="checkbox" id="s0-6"><span>2 eggs</span></label>
+<label><input type="checkbox" id="s0-7"><span>1 tsp salt</span></label>
+<label><input type="checkbox" id="s0-8"><span>6 cups flour</span></label>
+<h2>Filling</h2>
+<label><input type="checkbox" id="s1-0"><span>1 cup butter, softened</span></label>
+<label><input type="checkbox" id="s1-1"><span>2 cups brown sugar</span></label>
+<label><input type="checkbox" id="s1-2"><span>4 tsp cinnamon</span></label>
+<h2>Frosting</h2>
+<label><input type="checkbox" id="s2-0"><span>8 oz cream cheese, softened</span></label>
+<label><input type="checkbox" id="s2-1"><span>½ cup butter, softened</span></label>
+<label><input type="checkbox" id="s2-2"><span>1 tsp vanilla</span></label>
+<label><input type="checkbox" id="s2-3"><span>3 cups powdered sugar</span></label>
+<label><input type="checkbox" id="s2-4"><span>1 Tbsp milk</span></label>
+</section><section id="cook">
+<h2>Make the dough</h2>
+<label><input type="checkbox" id="c1"><div><b>1. Wake the yeast</b><ul><li>½ cup warm water</li><li>2 packets yeast</li><li>2 Tbsp sugar</li></ul><p>Stir in a small bowl until dissolved. Set aside.</p></div></label>
+<label><input type="checkbox" id="c2"><div><b>2. Make the pudding</b><ul><li>1 box vanilla pudding</li><li>Milk per box</li></ul><p>Prepare in a large bowl, following the box.</p></div></label>
+<label><input type="checkbox" id="c3"><div><b>3. Build the dough</b><ul><li>½ cup melted butter</li><li>2 eggs</li><li>1 tsp salt</li><li>Yeast mixture</li></ul><p>Mix butter, eggs and salt into the pudding. Then blend in the yeast.</p></div></label>
+<label><input type="checkbox" id="c4"><div><b>4. Add flour and knead</b><ul><li>6 cups flour</li></ul><p>Stir in gradually. Knead on a floured surface until smooth and shape into a ball.</p></div></label>
+<label><input type="checkbox" id="c5"><div><b>5. First rise ⏳</b><p>Greased bowl, covered, until doubled.</p></div></label>
+<label><input type="checkbox" id="c6"><div><b>6. Second rise ⏳</b><p>Punch down, then let it rise again.</p></div></label>
+<h2>Fill and shape</h2>
+<label><input type="checkbox" id="c7"><div><b>7. Roll it out</b><p>On a floured surface, roll to about 34 × 21 inches.</p></div></label>
+<label><input type="checkbox" id="c8"><div><b>8. Butter</b><ul><li>1 cup softened butter</li></ul><p>Spread over the dough.</p></div></label>
+<label><input type="checkbox" id="c9"><div><b>9. Cinnamon sugar</b><ul><li>2 cups brown sugar</li><li>4 tsp cinnamon</li></ul><p>Mix, then sprinkle over the butter.</p></div></label>
+<label><input type="checkbox" id="c10"><div><b>10. Roll and cut</b><p>Roll up tightly. Cut about every 2 inches.</p></div></label>
+<label><input type="checkbox" id="c11"><div><b>11. Pan them</b><p>Lightly greased cookie sheet, cut side down, 2 inches apart. Press each one down gently.</p></div></label>
+<label><input type="checkbox" id="c12"><div><b>12. Final rise ⏳</b><p>Cover and let double.</p></div></label>
+<h2>Bake and frost</h2>
+<label><input type="checkbox" id="c13"><div><b>13. Preheat to 350°F</b><p>Start during the last part of the final rise.</p></div></label>
+<label><input type="checkbox" id="c14"><div><b>14. Bake 15–20 min</b><p>Pull when they just start to turn golden. Don't overbake.</p></div></label>
+<label><input type="checkbox" id="c15"><div><b>15. Make the frosting</b><ul><li>8 oz cream cheese</li><li>½ cup butter</li><li>1 tsp vanilla</li><li>3 cups powdered sugar</li><li>1 Tbsp milk</li></ul><p>While the rolls bake, blend until smooth.</p></div></label>
+<label><input type="checkbox" id="c16"><div><b>16. Frost</b><p>Cool 3–5 minutes, then frost while warm.</p></div></label>
+</section>
+<p class="m">Yield: the original says 8 rolls, but its measurements work out to roughly 10–17, depending on which side you roll from. Have a second pan ready.</p>
+<p class="m">Rise times aren't listed step by step; go by size. Frosting keeps covered in the fridge up to 1 week.</p>
+<p class="m">Source: <a href="http://secretcopycatrestaurantrecipes.com/cinnabon-cinnamon-rolls/">Secret Copycat Restaurant Recipes</a></p>
+<p><button id="rs">Start over (clear checks)</button></p></main>
+<script>
+const $=i=>document.getElementById(i),K='rolls-v1';let s={};
+try{s=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const boxes=[...document.querySelectorAll('input')];
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};
+function mark(){document.querySelectorAll('.next').forEach(e=>e.classList.remove('next'));const b=boxes.find(b=>!b.checked&&!b.closest('section').hidden);if(b)b.closest('label').classList.add('next')}
+function tab(t){s.tab=t;$('shop').hidden=t!='shop';$('cook').hidden=t!='cook';$('ts').setAttribute('aria-pressed',t=='shop');$('tc').setAttribute('aria-pressed',t=='cook');save();mark()}
+boxes.forEach(b=>{b.checked=!!s[b.id];b.onchange=()=>{s[b.id]=b.checked;save();mark()}});
+$('ts').onclick=()=>tab('shop');$('tc').onclick=()=>tab('cook');
+$('go').onclick=()=>document.querySelector('.next')?.scrollIntoView({behavior:'smooth',block:'center'});
+let armed;$('rs').onclick=()=>{if(!armed){armed=1;$('rs').textContent='Tap again to clear';return}armed=0;$('rs').textContent='Start over (clear checks)';s={tab:s.tab};boxes.forEach(b=>b.checked=false);save();mark()};
+tab(s.tab||'cook');
+</script></body></html>
