@@ -5,6 +5,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="icon-iced-roll.png">
+<meta name="build" content="1798556696">
 <style>
 @font-face{font-family:Text;src:url(text.woff2);font-weight:400;font-display:swap}
 @font-face{font-family:Text;src:url(text-bold.woff2);font-weight:700;font-display:swap}
@@ -44,7 +45,7 @@ nav svg{width:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap
 .bar{position:absolute;z-index:1;top:env(safe-area-inset-top);left:0;right:0;height:4px;background:#fff9}.bar i{display:block;height:100%;width:0;background:var(--pine)}
 @keyframes peek{0%,100%{transform:none}30%{transform:translateX(-58px)}52%{transform:translateX(0)}70%{transform:translateX(-20px)}86%{transform:none}}
 @keyframes tap{0%,100%{transform:none}30%{transform:translateX(7px)}52%{transform:none}70%{transform:translateX(3px)}}
-.peek .slide{animation:peek 1.25s cubic-bezier(.35,0,.25,1)}.peek #f svg{animation:tap 1.25s ease-in-out}
+.peek .page{animation:peek 1.25s cubic-bezier(.35,0,.25,1)}.peek #f svg{animation:tap 1.25s ease-in-out}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e0a03c;outline-offset:2px}
 @media(max-height:680px){.top{flex-basis:30%}body{font-size:17px}h2{font-size:25px}.body{padding-top:15px}}
 @media(max-height:680px){.am{margin-top:8px}.am li{padding:3px 0}}
@@ -73,7 +74,15 @@ addEventListener('pointerdown',wake,{once:true});document.addEventListener('visi
 const app=document.querySelector('.app');let peeks=0,pk;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const stopPeek=()=>{clearTimeout(pk);peeks=9;app.classList.remove('peek')};
-const peek=()=>{if(calm||peeks>=3||at())return;peeks++;app.classList.add('peek');pk=setTimeout(()=>{app.classList.remove('peek');pk=setTimeout(peek,2600)},1300)};
+const peek=()=>{const i=at();if(calm||i>=N-1||peeks>=(i?1:3))return;peeks++;app.classList.add('peek');pk=setTimeout(()=>{app.classList.remove('peek');pk=setTimeout(peek,2600)},1300)};
 for(const e of['pointerdown','touchstart','wheel','keydown'])addEventListener(e,stopPeek,{passive:true,once:true});
 pk=setTimeout(peek,1100);
+// Home Screen copies can hang on to an old version: look for a newer one on open and on return
+const mine=document.querySelector('meta[name=build]')?.content;
+const fresh=async()=>{try{
+  const t=await(await fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'})).text();
+  const b=t.match(/name="build" content="(\d+)"/)?.[1];
+  if(b&&mine&&+b>+mine&&sessionStorage.getItem('tried')!==b){sessionStorage.setItem('tried',b);location.replace(location.pathname+'?v='+b)}
+}catch(e){}};
+fresh();document.addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});
 </script></body></html>
