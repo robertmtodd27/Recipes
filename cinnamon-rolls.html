@@ -5,7 +5,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="icon-iced-roll.png">
-<meta name="build" content="1798557106">
+<meta name="build" content="1798558050">
 <style>
 @font-face{font-family:Text;src:url(text.woff2);font-weight:400;font-display:swap}
 @font-face{font-family:Text;src:url(text-bold.woff2);font-weight:700;font-display:swap}
@@ -55,10 +55,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e0a0
 .ph{position:relative;width:min(230px,33vh);aspect-ratio:23/34;margin:18px 0 16px;border:7px solid var(--ink);border-radius:32px;overflow:hidden;background:#fff;font-size:12px;text-align:left}
 .sc{position:absolute;inset:0;opacity:0;transition:opacity .3s}.sc.on{opacity:1}
 .pg{width:100%;height:52%;object-fit:cover;display:block}.ln{height:13px;width:62%;background:#1d1d1b;border-radius:3px;margin:14px 12px 9px}.ln.s{height:8px;width:80%;background:#d4d4cf;margin-top:0}
-.sb{position:absolute;left:9px;right:9px;bottom:12px;display:flex;gap:7px;align-items:center}.sb span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#ecece8;border-radius:99px;padding:9px 12px}
-.sb u{text-decoration:none;background:#ecece8;border-radius:99px;width:34px;height:34px;display:grid;place-items:center;font-size:11px;letter-spacing:1px}
-.menu,.sheet{position:absolute;background:#f6f6f3;box-shadow:0 4px 24px #0004}.menu{right:9px;bottom:12px;width:74%;border-radius:18px;padding:6px}.sheet{left:0;right:0;bottom:0;border-radius:20px 20px 0 0;padding:16px 10px 20px}
-.menu p,.sheet p{display:flex;gap:8px;align-items:center;margin:0;padding:10px;border-radius:12px}.sheet p{background:#fff;margin-top:6px}
+.sb{position:absolute;left:8px;right:8px;bottom:11px;display:flex;gap:5px;align-items:center}.ph u{text-decoration:none}.sb>u,.sb>span{background:#ecece8;border-radius:99px;height:34px;display:flex;align-items:center;justify-content:center}.sb>u{width:34px;flex:none}.sb>span{flex:1;min-width:0;justify-content:flex-start;gap:6px;padding:0 8px;white-space:nowrap;font-size:11px}.sb em{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis}.sb .hit{display:grid;place-items:center;width:24px;height:24px;flex:none}
+.menu,.sheet{position:absolute;background:#f6f6f3;box-shadow:0 4px 24px #0004}.menu{left:20px;right:20px;bottom:12px;border-radius:18px;padding:6px}.sheet{left:0;right:0;bottom:0;border-radius:20px 20px 0 0;padding:12px 11px 16px}.sheet.full{top:12px}
+.menu p,.list p{display:flex;gap:8px;align-items:center;margin:0;padding:9px;border-radius:12px;font-size:12px}.list{background:#fff;border-radius:14px;margin-top:12px;padding:3px}
+.who{display:flex;gap:8px;align-items:center;font-weight:700;padding-bottom:10px;border-bottom:1px solid #dcdcd8}.who img{width:30px;border-radius:7px}
+.apps,.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.apps i{aspect-ratio:1;border-radius:10px;background:#dcdcd6}.acts span{text-align:center;font-size:8.5px;line-height:1.2;white-space:nowrap}.acts u{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 5px;border-radius:50%;background:#e2e2dc}.acts .hit:after{border-radius:50%!important}
 .ph svg{width:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .dl{background:#f0f0ec;padding:12px}.tp{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.tp span{width:28px;height:28px;border-radius:50%;background:#dededa}.tp u{text-decoration:none;background:#1a73e8;color:#fff;font-weight:700;padding:7px 14px;border-radius:99px}
 .nm,.tg{background:#fff;border-radius:14px;padding:11px;display:flex;align-items:center;gap:10px;margin-bottom:10px;font-weight:700}.nm img{width:36px;border-radius:9px}.tg{justify-content:space-between;font-weight:400}.tg s{width:38px;height:22px;border-radius:99px;background:#34a853;position:relative}.tg s:after{content:"";position:absolute;right:2px;top:2px;width:18px;height:18px;border-radius:50%;background:#fff}
@@ -74,9 +75,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e0a0
 <div class="guide" id="guide" role="dialog" aria-modal="true" aria-label="Save to your Home Screen" hidden><div class="gin">
 <h2>Save it like an app</h2>
 <div class="ph" aria-hidden="true">
-<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="sb"><span>robertmtodd27.github.io</span><u class="hit">•••</u></div></div>
-<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="menu"><p class="hit"><svg viewBox="0 0 24 24"><path d="M12 15V3M8 6.5l4-4 4 4M8 10H6v11h12V10h-2"/></svg>Share</p><p>Add to Bookmarks</p><p>New Tab</p></div></div>
-<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="sheet"><p>Copy</p><p>Add Bookmark</p><p class="hit"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>Add to Home Screen</p></div></div>
+<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="sb"><u><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></u><span><u class="hit"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h9"/></svg></u><em>robertmtodd27.github.io</em></span><u><svg viewBox="0 0 24 24"><rect x="4" y="4" width="12" height="12" rx="3"/><path d="M8 20h9a3 3 0 0 0 3-3V8"/></svg></u></div></div>
+<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="menu"><p class="hit"><svg viewBox="0 0 24 24"><path d="M12 15V3M8 6.5l4-4 4 4M8 10H6v11h12V10h-2"/></svg>Share</p><p><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>Add to Bookmarks</p><p><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg>Find on Page</p></div></div>
+<div class="sc"><img class="pg" src="rolls-cover.jpg" alt=""><div class="ln"></div><div class="ln s"></div><div class="sheet"><div class="who"><img src="icon-iced-roll.png" alt="">Cinnamon Rolls</div><div class="apps"><i></i><i></i><i></i><i></i></div><div class="acts"><span><u><svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V4h10"/></svg></u>Copy</span><span><u><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></u>Bookmark</span><span><u><svg viewBox="0 0 24 24"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><path d="M11 12h2"/></svg></u>Reading</span><span><u class="hit"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></u>View More</span></div></div></div>
+<div class="sc"><div class="sheet full"><div class="who"><img src="icon-iced-roll.png" alt="">Cinnamon Rolls</div><div class="apps"><i></i><i></i><i></i><i></i></div><div class="acts"><span><u><svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V4h10"/></svg></u>Copy</span><span><u><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></u>Bookmark</span><span><u><svg viewBox="0 0 24 24"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><path d="M11 12h2"/></svg></u>Reading</span><span><u class=""><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></u>View Less</span></div><div class="list"><p><svg viewBox="0 0 24 24"><path d="M12 3l2.7 6 6.3.6-4.8 4.2 1.5 6.2L12 16.7 6.3 20l1.5-6.2L3 9.6 9.3 9z"/></svg>Add to Favorites</p><p><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg>Find on Page</p><p class="hit"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>Add to Home Screen</p></div></div></div>
 <div class="sc dl"><div class="tp"><span></span><u class="hit">Add</u></div><div class="nm"><img src="icon-iced-roll.png" alt="">Cinnamon Rolls</div><div class="tg">Open as Web App<s></s></div></div>
 <div class="sc hm"><i></i><i></i><i></i><i></i><i></i><b><img src="icon-iced-roll.png" alt=""><em>Cinnamon Rolls</em></b><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
@@ -117,15 +119,15 @@ const fresh=async()=>{try{
 }catch(e){}};
 fresh();document.addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});
 // how to save to the Home Screen: a link on iPhone and iPad, or opened directly by #save
-const steps=[['Tap the three dots by the address bar','See a Share button there instead? Tap that and skip ahead.'],['Tap Share',''],['Tap Add to Home Screen','You may need to scroll down to find it.'],['Tap Add','Leave Open as Web App switched on.'],['Now it’s on your Home Screen','Open it from there next time.']];
+const steps=[['Tap the lines in the address bar','No lines? Tap the three dots or Share button.'],['Tap Share',''],['Tap View More','It’s on the right, below the app icons.'],['Tap Add to Home Screen','It’s near the bottom of the list.'],['Tap Add','Leave Open as Web App switched on.'],['Now it’s on your Home Screen','Open it from there next time.']];
 const saved=navigator.standalone||matchMedia('(display-mode:standalone)').matches;
 const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1);
 const scenes=[...document.querySelectorAll('.sc')];let gi=0,gt;
 steps.forEach((_,i)=>{const d=document.createElement('button');d.ariaLabel='Step '+(i+1);d.onclick=()=>scene(i,1);$('dots').append(d)});
-function scene(i,held){gi=i;scenes.forEach((e,j)=>e.classList.toggle('on',j==i));[...$('dots').children].forEach((e,j)=>e.classList.toggle('on',j==i));$('cap').textContent=(i<4?i+1+'. ':'')+steps[i][0];$('sub').textContent=steps[i][1];clearTimeout(gt);if(!held&&!calm)gt=setTimeout(()=>scene((i+1)%5),3200)}
+function scene(i,held){gi=i;scenes.forEach((e,j)=>e.classList.toggle('on',j==i));[...$('dots').children].forEach((e,j)=>e.classList.toggle('on',j==i));$('cap').textContent=(i<5?i+1+'. ':'')+steps[i][0];$('sub').textContent=steps[i][1];clearTimeout(gt);if(!held&&!calm)gt=setTimeout(()=>scene((i+1)%steps.length),3200)}
 const openGuide=()=>{stopPeek();$('guide').hidden=false;scene(0,calm)};
 $('gx').onclick=()=>{clearTimeout(gt);$('guide').hidden=true};
-document.querySelector('.ph').onclick=()=>scene((gi+1)%5,1);
+document.querySelector('.ph').onclick=()=>scene((gi+1)%steps.length,1);
 $('keep').onclick=openGuide;$('keep').hidden=saved||!apple;
 if(location.hash=='#save'){history.replaceState(null,'',location.pathname);if(!saved)openGuide()}
 </script></body></html>
